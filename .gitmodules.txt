@@ -1,0 +1,11 @@
+[submodule "our-games"]
+    path = our-games
+    url = https://github.com/AdventurousMindGames-Devs/Our-Games.git
+
+[submodule "assets"]
+    path = assets
+    url = https://github.com/AdventurousMindGames-Devs/Assets-Project.git
+
+[submodule "docs"]
+    path = docs
+    url = https://github.com/AdventurousMindGames-Devs/Documents.git
